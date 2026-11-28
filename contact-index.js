@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('a').forEach(link=>{if(link.textContent.trim().toLowerCase()==='book a call'){link.href='contact.html';link.removeAttribute('target')}})});

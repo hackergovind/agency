@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Start a project with lemonic.">
+  <title>Book a call — lemonic</title>
+  <link rel="icon" href="images/17.png" type="image/png">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Back to lemonic">LEMONIC</a>
+    <a class="back" href="index.html">← Back home</a>
+  </header>
+  <main class="contact-layout">
+    <section class="intro" aria-labelledby="contact-title">
+      <p class="eyebrow">Start a conversation</p>
+      <h1 id="contact-title">LET’S BUILD<br>THE NEXT<br>MOMENTUM.</h1>
+      <p class="lede">Tell us what needs to move. We build high-performance websites and apps, AI automations, growth systems, SEO/AEO, and security operations.</p>
+      <div class="capabilities" aria-label="Lemonic capabilities"><span>Web &amp; app development</span><span>AI automation</span><span>Growth &amp; performance ads</span><span>SEO / AEO</span><span>VAPT &amp; SOC</span></div>
+    </section>
+    <section class="form-panel" aria-labelledby="form-title">
+      <p class="eyebrow">Project brief</p><h2 id="form-title">BOOK A CALL</h2>
+      <form id="contact-form" novalidate>
+        <div class="form-grid">
+          <label>Full name<input name="name" autocomplete="name" required maxlength="100"></label>
+          <label>Work email<input name="email" autocomplete="email" type="email" required maxlength="254"></label>
+          <label>Company / brand<input name="company" autocomplete="organization" maxlength="120"></label>
+          <label>Website <span class="optional">optional</span><input name="website" type="url" placeholder="https://" maxlength="300"></label>
+        </div>
+        <fieldset><legend>What can we help with?</legend><div class="service-grid">
+          <label><input type="checkbox" name="services" value="Web & app development">Web &amp; app development</label><label><input type="checkbox" name="services" value="AI automation">AI automation</label><label><input type="checkbox" name="services" value="Growth & performance ads">Growth &amp; performance ads</label><label><input type="checkbox" name="services" value="SEO / AEO">SEO / AEO</label><label><input type="checkbox" name="services" value="VAPT & SOC">VAPT &amp; SOC</label>
+        </div></fieldset>
+        <label class="message">What are you looking to achieve?<textarea name="message" required maxlength="3000" placeholder="Goals, scope, timeline, or the problem you want solved."></textarea></label>
+        <label class="honeypot" aria-hidden="true">Leave this blank<input name="company_site" tabindex="-1" autocomplete="off"></label>
+        <div class="form-footer"><p id="form-status" role="status" aria-live="polite"></p><button type="submit" id="submit-button">Send project brief <span>→</span></button></div>
+      </form>
+    </section>
+  </main>
+  <footer>LEMONIC — ENGINEERING GROWTH, AUTOMATION &amp; SECURITY.</footer>
+  <script src="contact.js"></script>
+</body>
+</html>

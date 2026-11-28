@@ -4,4 +4,6 @@
 .github/**
 .gitignore
 *.md
+.wrangler
+.wrangler/**
 wrangler.json
